@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  background: #f5f7fa;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+#map {
+  height: 420px;
+  width: 94%;
+  margin: 15px auto;
+  border-radius: 12px;
+}
+#map img {
+  border-radius: 12px;
+}
